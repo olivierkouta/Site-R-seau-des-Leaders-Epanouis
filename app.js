@@ -19,15 +19,6 @@ const team = [
     theme: "dark"
   },
   {
-    id: "marie", name: "Marie-Reine Ntabala",
-    role: "Directrice Stratégique des Médias & Co-fondatrice",
-    org: "Fulfilled Leaders Network (FLN) / Réseau des Leaders Épanouis (RLE)",
-    desc: "Membre fondatrice, Marie-Reine joue un rôle déterminant dans la construction, le positionnement et le rayonnement institutionnel du réseau. Elle dirige l'élaboration et la mise en œuvre des stratégies médiatiques et marketing, en veillant à la cohérence de l'image de marque et à la visibilité de l'organisation à travers ses différentes plateformes et initiatives. Dotée d'une vision stratégique, d'un sens aigu de la communication et d'un engagement profond envers l'impact social, elle contribue à bâtir une identité forte, crédible et inspirante pour l'organisation.",
-    img: "Photos RLE/marie_official.png",
-    isPortrait: true,
-    theme: "light"
-  },
-  {
     id: "sephora", name: "Sephora Ilunga",
     role: "Directrice Marketing et Événements",
     org: "Fulfilled Leaders Network (FLN) / Réseau des Leaders Épanouis (RLE)",
@@ -35,15 +26,6 @@ const team = [
     img: "Photos RLE/Image Finale Séphora.jpg",
     isPortrait: true,
     theme: "dark"
-  },
-  {
-    id: "urielle", name: "Urielle Katende",
-    role: "Éditrice en Chef - Contenu & Réseaux Sociaux",
-    org: "Fulfilled Leaders Network (FLN) / Réseau des Leaders Épanouis (RLE)",
-    desc: "Urielle joue un rôle central dans la création, la supervision et la diffusion de contenus stratégiques qui renforcent la visibilité du réseau. Spécialiste du contenu numérique et passionnée par la communication engageante, elle coordonne les campagnes multimédias, développe la présence du réseau sur les plateformes sociales et veille à ce que chaque message reflète fidèlement la mission et les valeurs de l'organisation. Grâce à sa créativité et son sens de l'innovation, elle contribue à mobiliser et connecter une nouvelle génération de leaders épanouis à travers le Canada.",
-    img: "Photos RLE/Image Finale Urielle.jpg",
-    isPortrait: true,
-    theme: "light"
   },
   {
     id: "nanouche", name: "Nanouche Mulaj",
