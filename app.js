@@ -266,58 +266,6 @@ function homeHTML() {
     </div>
   </header>
 
-  <!-- SECTION DÉDIÉE ÉVÉNEMENT PHARE : OSER BRILLER 2E ÉDITION -->
-  <section class="featured-event">
-    <div class="featured-event-inner">
-      <div class="featured-event-poster">
-        <img src="Photos RLE/affiche_oser_briller_2.jpg" alt="Affiche Conférence Oser Briller 2e édition" />
-      </div>
-      <div class="featured-event-content">
-        <p class="featured-eyebrow">ÉVÉNEMENT ANNUEL • 2ᵉ ÉDITION</p>
-        <h2 class="featured-title">Conférence <em>Oser Briller</em></h2>
-        <div class="theme-badge">THÈME : HÉRITAGE & AVENIR</div>
-        <p class="featured-desc">
-          Rejoignez-nous pour la 2ᵉ édition de notre grande conférence annuelle. Un rendez-vous d'exception axé sur le leadership, la passion, la vision et la croissance économique.
-        </p>
-
-        <div class="featured-details-grid">
-          <div class="detail-item">
-            <span class="detail-icon">📅</span>
-            <div>
-              <strong>Date</strong>
-              <p>Samedi 17 Octobre 2026</p>
-            </div>
-          </div>
-          <div class="detail-item">
-            <span class="detail-icon">⏰</span>
-            <div>
-              <strong>Horaire</strong>
-              <p>15h00 – 18h00</p>
-            </div>
-          </div>
-          <div class="detail-item">
-            <span class="detail-icon">📍</span>
-            <div>
-              <strong>Lieu</strong>
-              <p>Collège La Cité (Ottawa)</p>
-            </div>
-          </div>
-          <div class="detail-item">
-            <span class="detail-icon">💡</span>
-            <div>
-              <strong>Programme</strong>
-              <p>Panel • Atelier interactif • Réseautage</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="featured-ctas">
-          <a href="https://eventbrite.com/e/billets-conference-oser-briller-2026-1999049338384?aff=ebdsshios&sg=dba5ddfd7f84051e3a94d12a5b985fc289b92cccc24be46e1f06a3f7bf29ae70c470aeefe1394bce01fed86c9e337e08e2e87f146a3c00fd0d1c549c1bf11e986d71a45ebc2760e896139cd1eb" target="_blank" rel="noopener" class="btn-primary" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none;">S'INSCRIRE</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- SECTION PARTENAIRES DE CONFIANCE (TIERS PLATINE & OR) -->
   <section class="partners-section">
     <div class="partners-inner">
