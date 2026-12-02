@@ -41,8 +41,8 @@ const team = [
 const newsSlides = [
   {
     date: "", tag: "CITATION",
-    title: "Le succès n'est pas définitif, l'échec n'est pas fatal : c'est le courage de continuer qui compte.",
-    desc: "Winston Churchill",
+    title: "Que le plus grand parmi vous soit votre serviteur.",
+    desc: "Jésus",
     img: "",
     bgClass: "stars-bg",
     isQuote: true
