@@ -360,14 +360,14 @@ function homeHTML() {
     </div>
   </section>
 
-  <!-- SECTION RETOUR SUR LA 1RE ÉDITION (FOND BLANC) -->
+  <!-- SECTION RETOUR SUR LA 2E ÉDITION (FOND BLANC) -->
   <section class="edition1-recap">
     <div class="edition1-inner">
       <div class="edition1-header">
-        <p class="edition1-eyebrow">1ʳᵉ ÉDITION • RETOUR EN IMAGES</p>
-        <h2 class="edition1-title">Conférence <em>Oser Briller 2025</em></h2>
+        <p class="edition1-eyebrow">2ᵉ ÉDITION • RETOUR EN IMAGES</p>
+        <h2 class="edition1-title">Conférence <em>Oser Briller 2026</em></h2>
         <p class="edition1-desc">
-          Un retour en images sur les moments forts de notre toute première édition.
+          Un retour en images sur les moments forts de notre deuxième édition.
         </p>
       </div>
 
@@ -375,27 +375,27 @@ function homeHTML() {
         <div class="edition1-slider">
           <div class="ed1-slide active" id="ed1-slide-0">
             <div class="ed1-img-box">
-              <img src="Image conférence 1/photo_panel_salle.jpg" alt="Vue d'ensemble de la salle et du panel de la 1re édition Oser Briller" />
+              <img src="Image Conférence 2/photo_1_2026-12-02_18-34-45.jpg" alt="Moment fort 1 de la 2e édition Oser Briller 2026" />
             </div>
           </div>
           <div class="ed1-slide" id="ed1-slide-1">
             <div class="ed1-img-box">
-              <img src="Image conférence 1/photo_1_2026-09-08_18-44-34.jpg" alt="Intervenants de la 1re édition" />
+              <img src="Image Conférence 2/photo_2_2026-12-02_18-34-45.jpg" alt="Moment fort 2 de la 2e édition Oser Briller 2026" />
             </div>
           </div>
           <div class="ed1-slide" id="ed1-slide-2">
             <div class="ed1-img-box">
-              <img src="Image conférence 1/photo_7_2026-09-07_17-10-34.jpg" alt="Intervention inspirante" />
+              <img src="Image Conférence 2/photo_3_2026-12-02_18-34-45.jpg" alt="Moment fort 3 de la 2e édition Oser Briller 2026" />
             </div>
           </div>
           <div class="ed1-slide" id="ed1-slide-3">
             <div class="ed1-img-box">
-              <img src="Image conférence 1/photo_6_2026-09-07_17-10-34.jpg" alt="Échanges et réseautage" />
+              <img src="Image Conférence 2/photo_4_2026-12-02_18-34-45.jpg" alt="Moment fort 4 de la 2e édition Oser Briller 2026" />
             </div>
           </div>
           <div class="ed1-slide" id="ed1-slide-4">
             <div class="ed1-img-box">
-              <img src="Image conférence 1/photo_3_2026-09-08_18-44-34.jpg" alt="Clôture de la 1re édition" />
+              <img src="Image Conférence 2/photo_5_2026-12-02_18-34-45.jpg" alt="Moment fort 5 de la 2e édition Oser Briller 2026" />
             </div>
           </div>
         </div>
